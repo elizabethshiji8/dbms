@@ -1,0 +1,37 @@
+nohup: ignoring input
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.1.171:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 429-908-856
+127.0.0.1 - - [15/Sep/2025 16:45:05] "GET /api/vehicles HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:46:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:46:04] "[33mGET /app.js HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Sep/2025 16:46:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Sep/2025 16:47:39] "GET /?registration_number=KLO1A9999&owner_name=LUFFY&make=TOYOTA&model=CAMRY&year=2020&color=BLACK HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:47:40] "[33mGET /app.js HTTP/1.1[0m" 404 -
+ * Detected change in '/workspaces/rahul/backend/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 429-908-856
+127.0.0.1 - - [15/Sep/2025 16:49:32] "GET /api/vehicles?q=KA01 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "GET /api/vehicles HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "[35m[1mPOST /api/vehicles HTTP/1.1[0m" 201 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "GET /api/vehicles?q=TN09 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "GET /api/vehicles?q=TN09 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "PUT /api/vehicles/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "GET /api/vehicles/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "DELETE /api/vehicles/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:50:52] "GET /api/vehicles HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:51:03] "GET /api/vehicles HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:51:22] "[35m[1mPOST /api/vehicles HTTP/1.1[0m" 201 -
+127.0.0.1 - - [15/Sep/2025 16:51:30] "GET /api/vehicles?q=TN09 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:51:37] "GET /api/vehicles?q=TN09 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:51:43] "PUT /api/vehicles/4 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:51:55] "GET /api/vehicles/4 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Sep/2025 16:52:01] "DELETE /api/vehicles/4 HTTP/1.1" 200 -
